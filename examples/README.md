@@ -1,6 +1,6 @@
 # sdks/node/examples - exemplos node (canonicos)
 
-@version 1.4.0 | criado: 15/10/2026 18:52 | atualizado: 18/10/2026 00:29
+@version 1.4.0 | criado: 15/10/2026 18:52 | atualizado: 01/12/2026 01:39
 
 ## O que e
 Os 7 exemplos node (.ts) - 4 endpoints + 3 variantes do WhatsApp - EXPORTADOS DA LANDING PAGE (fonte unica
@@ -31,20 +31,20 @@ _generate_node_examples.mjs (prefixo _ = ferramenta, nao exemplo)
 ## Relatorio da ultima execucao
 | Data | Modo | Resultado |
 |------|------|-----------|
-| 18/10/2026 00:29 | exportacao | OK - 7 exemplos node exportados da landing. |
+| 01/12/2026 01:39 | exportacao | OK - 7 exemplos node exportados da landing. |
 
 | Arquivo | Endpoint | Status | Gerado em |
 |---------|----------|--------|-----------|
-| health.ts | GET  /v1/health | exportado (361 chars) | 18/10/2026 00:29 |
-| transcribe.ts | POST /v1/audio/transcriptions | exportado (860 chars) | 18/10/2026 00:29 |
-| diagnose.ts | POST /v1/analyze/diagnostic | exportado (4406 chars) | 18/10/2026 00:29 |
-| audit.ts | POST /v1/analyze/riskAudit | exportado (3286 chars) | 18/10/2026 00:29 |
-| whatsapp_preview.ts | POST /v1/whatsapp/extractConversations | exportado (1012 chars) | 18/10/2026 00:29 |
-| whatsapp_periodo.ts | POST /v1/whatsapp/extractConversations | exportado (1027 chars) | 18/10/2026 00:29 |
-| whatsapp_janelas.ts | POST /v1/whatsapp/extractConversations | exportado (1114 chars) | 18/10/2026 00:29 |
+| health.ts | GET  /v1/health | exportado (361 chars) | 01/12/2026 01:39 |
+| transcribe.ts | POST /v1/audio/transcriptions | exportado (860 chars) | 01/12/2026 01:39 |
+| diagnose.ts | POST /v1/analyze/diagnostic | exportado (4406 chars) | 01/12/2026 01:39 |
+| audit.ts | POST /v1/analyze/riskAudit | exportado (3286 chars) | 01/12/2026 01:39 |
+| whatsapp_preview.ts | POST /v1/whatsapp/extractConversations | exportado (1012 chars) | 01/12/2026 01:39 |
+| whatsapp_periodo.ts | POST /v1/whatsapp/extractConversations | exportado (1027 chars) | 01/12/2026 01:39 |
+| whatsapp_janelas.ts | POST /v1/whatsapp/extractConversations | exportado (1114 chars) | 01/12/2026 01:39 |
 
 ## Datas
 - Criacao:     15/10/2026 18:52
-- Atualizacao: 18/10/2026 00:29
+- Atualizacao: 01/12/2026 01:39
 
 Gerado automaticamente por _generate_node_examples.mjs - NAO edite a mao.

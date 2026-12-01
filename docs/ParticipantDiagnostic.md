@@ -10,7 +10,9 @@ Name | Type
 `role` | string
 `name` | string
 `confidence` | string
+`source` | string
 `evidence` | string
+`evidences` | Array&lt;string&gt;
 
 ## Example
 
@@ -23,7 +25,9 @@ const example = {
   "role": null,
   "name": null,
   "confidence": null,
+  "source": null,
   "evidence": null,
+  "evidences": null,
 } satisfies ParticipantDiagnostic
 
 console.log(example)
